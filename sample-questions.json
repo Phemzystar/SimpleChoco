@@ -1,0 +1,30 @@
+{
+  "title": "Pharmacology Starter Pack",
+  "subject": "Medicine",
+  "questions": [
+    {
+      "id": "pharm-001",
+      "type": "single",
+      "question": "Which receptor is coupled to Gi proteins?",
+      "options": ["Alpha-1", "Alpha-2", "Beta-1", "Beta-2"],
+      "answer": 1,
+      "explanation": "Alpha-2 adrenergic receptors are coupled to Gi proteins, which inhibit adenylyl cyclase."
+    },
+    {
+      "id": "pharm-002",
+      "type": "multiple",
+      "question": "Which of the following are opioid receptor effects? Select all that apply.",
+      "options": ["Reduced neurotransmitter release", "Increased potassium conductance", "Increased calcium influx", "Inhibition of adenylyl cyclase"],
+      "answer": [0, 1, 3],
+      "explanation": "Opioid receptors are Gi/o-coupled: they inhibit adenylyl cyclase, reduce presynaptic calcium entry and increase postsynaptic potassium conductance."
+    },
+    {
+      "id": "pharm-003",
+      "type": "truefalse",
+      "question": "Opioid receptor activation can reduce presynaptic calcium entry.",
+      "options": ["True", "False"],
+      "answer": 0,
+      "explanation": "Activation of presynaptic opioid receptors inhibits voltage-gated calcium channels, reducing neurotransmitter release."
+    }
+  ]
+}
